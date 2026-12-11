@@ -15,6 +15,15 @@
 </head>
 <body>
   <a class="evitement" href="#contenu">Aller au contenu</a>
+  {%- assign annonce = site.data.annonce %}
+  {%- if annonce.texte %}
+  <div class="annonce">
+    <p class="conteneur">
+      {{ annonce.texte }}
+      {%- unless page.url == annonce.lien %} <a href="{{ annonce.lien | relative_url }}">{{ annonce.lien_texte }}</a>{% endunless %}
+    </p>
+  </div>
+  {%- endif %}
   <header class="conteneur entete">
     <a class="logotype" href="{{ '/' | relative_url }}">
       <span class="logotype-nom">Coworking</span>

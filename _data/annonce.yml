@@ -1,0 +1,5 @@
+# Bandeau affiché en haut de toutes les pages.
+# Pour le retirer quand les bureaux sont loués : supprimer la ligne texte (le bandeau disparaît).
+texte: "Deux grands bureaux privatifs se libèrent fin décembre&nbsp;: disponibles à partir de janvier 2027."
+lien: /bureaux-privatifs/
+lien_texte: Voir les bureaux
