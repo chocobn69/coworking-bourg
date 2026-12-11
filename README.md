@@ -13,6 +13,7 @@ Hébergé par GitHub Pages : chaque push sur `master` met le site en ligne.
 | Adresse, téléphone, mail, horaires | `_data/infos.yml` |
 | Textes de la page d'accueil | `index.html` |
 | Questions fréquentes | `_includes/faq.html` |
+| Bandeau d'annonce en haut des pages | `_data/annonce.yml` (supprimer la ligne `texte` pour le retirer) |
 | Pages open space, bureaux privatifs, salle de réunion | `open-space.html`, `bureaux-privatifs.html`, `salle-de-reunion.html` (en-tête du fichier) |
 | Couleurs, typo, mise en page | `assets/css/main.css` |
 
